@@ -5,20 +5,20 @@
 class Tuiwall < Formula
   desc "CLI wallpaper engine for the terminal"
   homepage "https://github.com/Mug-Costanza/tuiwall"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.1.0/tuiwall_Darwin_x86_64.tar.gz"
-      sha256 "de35c2bc5f514c6f7f31ceead79896e932d5e217815f5b00659e91a8250c24a2"
+      url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.2.0/tuiwall_Darwin_x86_64.tar.gz"
+      sha256 "a54a06016047ea0a002581d34449428e896e367edfafa1e6d4c596f3000fc246"
 
       define_method(:install) do
         bin.install "tuiwall"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.1.0/tuiwall_Darwin_arm64.tar.gz"
-      sha256 "23a3b92182efffe6254277d6f17d81ac2364686aabcdb859ff1d453ef76c76a0"
+      url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.2.0/tuiwall_Darwin_arm64.tar.gz"
+      sha256 "c7c33de005d92763c8d6ac4e9e0a314eb8f199d6746c2d0b942d0da8984cea9c"
 
       define_method(:install) do
         bin.install "tuiwall"
@@ -28,15 +28,15 @@ class Tuiwall < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.1.0/tuiwall_Linux_x86_64.tar.gz"
-      sha256 "541dd7aa61b5a1961bf383b09696d8c6adb5933af70251a6ae869d61b5cd427f"
+      url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.2.0/tuiwall_Linux_x86_64.tar.gz"
+      sha256 "5d8d685baf2983af9f288f97341df8c7e739e9a83ee50542cfcea0f13c251c50"
       define_method(:install) do
         bin.install "tuiwall"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.1.0/tuiwall_Linux_arm64.tar.gz"
-      sha256 "3b026ba534d87e0c76b2501f503bf17397e95106608a355b3b26b6e83e96ef1d"
+      url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.2.0/tuiwall_Linux_arm64.tar.gz"
+      sha256 "d5c750c524ae26703d46f25927cbf7a628dddfdffa4bbdf20a5ea8bb25f659f9"
       define_method(:install) do
         bin.install "tuiwall"
       end
