@@ -10,7 +10,7 @@ class Tuiwall < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.2.0/tuiwall_Darwin_x86_64.tar.gz"
-      sha256 "a54a06016047ea0a002581d34449428e896e367edfafa1e6d4c596f3000fc246"
+      sha256 "2f0f0203ae66c04d18398408ddb2fc2f63c4bf2e502f81b16442f296fd4b33d5"
 
       define_method(:install) do
         bin.install "tuiwall"
@@ -18,7 +18,7 @@ class Tuiwall < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.2.0/tuiwall_Darwin_arm64.tar.gz"
-      sha256 "c7c33de005d92763c8d6ac4e9e0a314eb8f199d6746c2d0b942d0da8984cea9c"
+      sha256 "6a87c26964ad6439bbdb5a025bb266d097b55c10ab246615ce51f1ef874b718b"
 
       define_method(:install) do
         bin.install "tuiwall"
@@ -29,14 +29,14 @@ class Tuiwall < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.2.0/tuiwall_Linux_x86_64.tar.gz"
-      sha256 "5d8d685baf2983af9f288f97341df8c7e739e9a83ee50542cfcea0f13c251c50"
+      sha256 "eb427103612868f1ad14667b54d0fda8218bd391dfc34f712eee67137f6b5ee9"
       define_method(:install) do
         bin.install "tuiwall"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/Mug-Costanza/tuiwall/releases/download/v0.2.0/tuiwall_Linux_arm64.tar.gz"
-      sha256 "d5c750c524ae26703d46f25927cbf7a628dddfdffa4bbdf20a5ea8bb25f659f9"
+      sha256 "44197c2f97cf439f0f7ebe5426fb63d3db89aeba7b0b9a7fa0360f4705fb49fd"
       define_method(:install) do
         bin.install "tuiwall"
       end
